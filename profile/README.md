@@ -10,6 +10,7 @@ Website: [deckardlab.tech/en](https://deckardlab.tech/en/)
 |---|---|---|
 | **Video stories.** Video series for your brand with recurring characters, a format people watch to the end and come back to. AI builds each episode from photos of your place, people write the story, and every video is labelled as made with AI. | Brands and local businesses | A percentage of revenue from new clients |
 | **Outbound sales for B2B.** We find companies your product suits, email the people who decide and book meetings with your sales team. | B2B companies | A percentage of revenue from closed deals |
+| **Wholesale accounts for manufacturers.** We find distributors and trade buyers in one territory, write to them and hand over each buyer who asks for samples, a price sheet or an opening order. You close the deal and ship. | Food and beverage brands and other manufacturers | A percentage of paid invoices from new accounts |
 | **Website and search.** A website that answers your clients’ questions, kept growing with articles on those questions, so people find you on Google and ChatGPT and other AI assistants can cite it. | Service businesses | A percentage of revenue from site clients plus a subscription fee |
 
 We count the clients who come in, not views.
