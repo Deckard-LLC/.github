@@ -14,6 +14,19 @@ Website: [deckardlab.tech/en](https://deckardlab.tech/en/)
 
 We count the clients who come in, not views.
 
+### Example: a new wholesale channel for a manufacturer
+
+This is how outbound sales works for a manufacturer that wants new wholesale buyers. It is an example of the process, not a finished case.
+
+1. **One region, one type of buyer.** For example, distributors that already supply snacks to bars and liquor stores in one region. The manufacturer tells us which products it is ready to ship, what first order size suits it and which buyers it is already talking to.
+2. **A list with reasons.** Deckard picks companies by their range, geography and the outlets they supply, and explains each choice. A distributor that already delivers chips and crackers to a local chain of stores gets a concrete offer to put a few of your products on its shelves.
+3. **Outreach.** Deckard writes to the buyers and handles the conversation. When a buyer asks for samples, wholesale terms or a first order, we hand over the contact with the full email history.
+4. **The manufacturer closes the deal.** Its team sends samples, agrees price, volume and timing, and issues the invoice.
+
+**How we count.** When we hand over a buyer, we record the company by its registration number, and the manufacturer confirms it is a new buyer it is not already talking to. Once a month we reconcile actual payments and returns from these buyers using a shared spreadsheet and an export from the manufacturer’s accounting system.
+
+**How we are paid.** A percentage of the first paid order from each new buyer, and a lower percentage of repeat orders for a year after the first payment. Nothing for the launch and no prepayment: if the buyers pay nothing, the commission is zero.
+
 ## How pay-for-results works
 
 1. **Your goal (free).** In a 30-minute diagnostic we work out where your clients come from and where they get lost, and choose one metric to grow, for example the number of new clients.
