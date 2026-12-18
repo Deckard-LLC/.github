@@ -14,18 +14,18 @@ Website: [deckardlab.tech/en](https://deckardlab.tech/en/)
 
 We count the clients who come in, not views.
 
-### Example: a new wholesale channel for a manufacturer
+### Example: new wholesale accounts for a food and beverage brand
 
-This is how outbound sales works for a manufacturer that wants new wholesale buyers. It is an example of the process, not a finished case.
+This is what we offer a brand that wants new wholesale accounts. It shows the process, not a finished case.
 
-1. **One region, one type of buyer.** For example, distributors that already supply snacks to bars and liquor stores in one region. The manufacturer tells us which products it is ready to ship, what first order size suits it and which buyers it is already talking to.
-2. **A list with reasons.** Deckard picks companies by their range, geography and the outlets they supply, and explains each choice. A distributor that already delivers chips and crackers to a local chain of stores gets a concrete offer to put a few of your products on its shelves.
-3. **Outreach.** Deckard writes to the buyers and handles the conversation. When a buyer asks for samples, wholesale terms or a first order, we hand over the contact with the full email history.
-4. **The manufacturer closes the deal.** Its team sends samples, agrees price, volume and timing, and issues the invoice.
+1. **One territory, one type of buyer.** For example, independent distributors that already supply snacks to bars, pubs and convenience stores in one US state or one UK region. The brand tells us which SKUs it can ship, its minimum order, the accounts it already has and any distributor exclusivity we must respect.
+2. **A shortlist with reasons.** We check each distributor’s line card, territory and the accounts it serves, and explain why it is on the list. A distributor that already delivers chips and crackers to a local store chain gets a concrete pitch: a few of your SKUs for a trial on the same shelves.
+3. **Outreach.** We write to category buyers and handle the replies. Emails follow CAN-SPAM in the US and GDPR and PECR in the UK and EU: business contacts only, a clear sender and a working opt-out. When a buyer asks for samples, a price sheet or an opening order, we hand over the contact with the full thread.
+4. **The brand closes the deal.** Its team sends samples, agrees pricing, volume and delivery, and invoices the buyer.
 
-**How we count.** When we hand over a buyer, we record the company by its registration number, and the manufacturer confirms it is a new buyer it is not already talking to. Once a month we reconcile actual payments and returns from these buyers using a shared spreadsheet and an export from the manufacturer’s accounting system.
+**How we count.** At handover we record each buyer by legal name and website, and the brand confirms it is a new account it is not already talking to. Once a month we reconcile paid invoices, returns and credits for these accounts from a shared sheet and an export from the brand’s accounting software, such as QuickBooks or Xero.
 
-**How we are paid.** A percentage of the first paid order from each new buyer, and a lower percentage of repeat orders for a year after the first payment. Nothing for the launch and no prepayment: if the buyers pay nothing, the commission is zero.
+**How we are paid.** A percentage of the first paid invoice from each new account, and a lower percentage of reorders for 12 months after that. No launch fee and no retainer: if the new accounts pay nothing, the commission is zero.
 
 ## How pay-for-results works
 
